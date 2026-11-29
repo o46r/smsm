@@ -1,2 +1,2 @@
-# smsm
+# smsmRepository name
 لعبة سمسم العربية
